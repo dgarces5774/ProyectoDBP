@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Personaliza tu Combo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="img/iconcarlsjr.png">
+</head>
+
+<body>
+  <h2>PERSONALIZA TU COMBO!!!</h2>
+
+  <div class="contenedor-form">
+    <form>
+      <!-- Número de combos -->
+      <label for="comboCantidad">Combos x:</label>
+      <input type="number" id="comboCantidad" name="comboCantidad" min="1" value="1">
+      <br><br>
+
+      <!-- Preparación -->
+      <p>Elige tu preparación:</p>
+      <input type="radio" id="conPan" name="Preparacion" value="conPan">
+      <label for="conPan">Con pan</label><br>
+
+      <input type="radio" id="sinPan" name="Preparacion" value="sinPan">
+      <label for="sinPan">Envuelto en lechuga (SIN PAN)</label>
+      <br><br>
+
+      <!-- Acompañantes -->
+      <p>Acompañantes:</p>
+      <input type="radio" id="papas" name="Acompañante" value="papas">
+      <label for="papas">Papas</label><br>
+
+      <input type="radio" id="aros" name="Acompañante" value="aros">
+      <label for="aros">Aros de cebolla</label>
+      <br><br>
+
+      <!-- Bebidas -->
+      <p>Elige tu bebida:</p>
+      <input type="radio" id="agua" name="Bebida" value="agua">
+      <label for="agua">Agua</label><br>
+
+      <input type="radio" id="coca" name="Bebida" value="coca">
+      <label for="coca">Coca Cola</label><br>
+
+      <input type="radio" id="fuzze" name="Bebida" value="fuzze">
+      <label for="fuzze">Fuzze Tea</label><br>
+
+      <input type="radio" id="jugo" name="Bebida" value="jugo">
+      <label for="jugo">Jugo de naranja</label>
+      <br><br>
+
+      <!-- Botón de envío -->
+      <button>Enviar Pedido</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
